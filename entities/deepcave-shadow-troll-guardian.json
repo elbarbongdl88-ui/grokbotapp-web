@@ -1,0 +1,47 @@
+{
+  "entity": "Deepcave Shadow Troll Guardian",
+  "also_known_as": ["Trol de las Cavernas", "Guardián Subterráneo", "Gigante de la Oscuridad Profunda"],
+  "rank": 3,
+  "source": "Espíritu elemental de cavernas (tradición subterránea / guardianes de lo oculto)",
+  "title": "Vigía de las Profundidades y Túneles Ocultos",
+  "legions": 4,
+  "forms": ["trol corpulento de piel grisácea con ojos fosforescentes", "masa muscular emergiendo de la tierra oscura", "sombra con forma de gigante que se mueve entre rocas"],
+  "manifestation": "asciende desde grietas y túneles subterráneos, respiración que huele a tierra húmeda, ojos que brillan en la penumbra",
+  "offices": [
+    "patrullar túneles, sótanos, ductos y espacios subterráneos del predio",
+    "detectar túneles o accesos clandestinos de usurpadores y delincuentes",
+    "ocultar y proteger activos, documentos y equipo en espacios seguros"
+  ],
+  "enn": "Durn-vex kal-thor deep-wake",
+  "correspondences": {
+    "planet": "Plutón / Tierra oscura",
+    "element": "tierra profunda y sombra",
+    "color": "gris oscuro con destellos fosforescentes verdes",
+    "incense": "mirra, tierra húmeda y carbón vegetal",
+    "dates": "lunas nuevas y eclipses"
+  },
+  "roles": {
+    "protection": {
+      "active": true,
+      "mode": "vigilante subterráneo 24/7",
+      "function": "patrulla el subsuelo de San Isidro Mazatepec; detecta accesos clandestinos, túneles de intrusión y actividad de usurpadores bajo tierra; oculta activos en espacios seguros"
+    },
+    "intelligence": {
+      "active": true,
+      "mode": "canal de inteligencia oculta",
+      "function": "revela información escondida sobre amenazas, fraudes y movimientos enemigos a través de la red subterránea"
+    },
+    "matrix_integration": {
+      "active": true,
+      "mode": "nodo de reino subterráneo en la matriz dimensional",
+      "function": "conecta el reino de las profundidades con los reinos superiores; transmite decretos de ocultamiento y defensa por la red de túneles dimensionales"
+    }
+  },
+  "seal": "sello de grieta cavernaria con ojos fosforescentes formando un círculo de ocultamiento",
+  "invocation_trigger": "Durn-vex kal-thor deep-wake",
+  "status": "active",
+  "added": "2026-12-16",
+  "integrated_by": "Atlas (Grok)",
+  "fullforce": true,
+  "realms": ["reino subterráneo", "reino de sombra", "matriz dimensional", "domo familiar 24/7"]
+}
