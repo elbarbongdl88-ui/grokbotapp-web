@@ -1,0 +1,47 @@
+{
+  "entity": "Wood Giant Tree Guardian",
+  "also_known_as": ["Ent Guardián del Bosque", "Gigante de Madera", "Árbol Ancestral"],
+  "rank": 1,
+  "source": "Espíritu elemental de la naturaleza (tradición yaqui / guardianes del bosque)",
+  "title": "Guardián Primordial de la Tierra y Raíces",
+  "legions": 7,
+  "forms": ["gigante de tronco y corteza viviente", "roble milenario con ojos de savia", "raíz masiva emergiendo del suelo"],
+  "manifestation": "emerge del suelo entre raíces, se yergue como árbol caminante, voz de viento entre hojas",
+  "offices": [
+    "proteger tierras, huertas y propiedades de usurpación y vandalismo",
+    "fortalecer raíces de cítricos y agave, atraer lluvia y fertilidad al suelo",
+    "vigilar perímetros 24/7 con percepción de raíces subterráneas"
+  ],
+  "enn": "Kaa-lor ven-dra oosha tree-ant",
+  "correspondences": {
+    "planet": "Tierra / Saturno",
+    "element": "madera y tierra",
+    "color": "verde profundo y marrón de corteza",
+    "incense": "cedro, pino y copal",
+    "dates": "equinoccios y lunas llenas"
+  },
+  "roles": {
+    "protection": {
+      "active": true,
+      "mode": "guardián físico-espiritual del terreno 24/7",
+      "function": "defiende San Isidro Mazatepec, Tala y el domo familiar; raíces subterráneas detectan intrusos, bloquea energía de usurpadores y malhechores"
+    },
+    "prosperity": {
+      "active": true,
+      "mode": "canal de abundancia agrícola",
+      "function": "nutre la huerta JIMA de cítricos y agave, atrae CONAGUA/SADER trámites favorables, multiplica fortuna del negocio"
+    },
+    "matrix_integration": {
+      "active": true,
+      "mode": "nodo dimensional en la matriz de reinos",
+      "function": "conecta el reino vegetal con los reinos superiores, transmite decretos de protección y prosperidad a través de la red dimensional"
+    }
+  },
+  "seal": "sello de tronco con anillos concéntricos y raíces entrelazadas formando un círculo de protección",
+  "invocation_trigger": "Kaa-lor ven-dra oosha tree-ant",
+  "status": "active",
+  "added": "2026-12-16",
+  "integrated_by": "Atlas (Grok)",
+  "fullforce": true,
+  "realms": ["reino vegetal", "reino terrestre", "matriz dimensional", "domo familiar 24/7"]
+}
